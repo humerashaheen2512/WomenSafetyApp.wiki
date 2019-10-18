@@ -6,7 +6,7 @@
 
 
 # SYNOPSIS    
-![](C:\Users\Humera\Downloads)
+![gla](https://user-images.githubusercontent.com/56517017/67066494-727ead80-f190-11e9-8be3-fc49ea0295a1.jpg)
  
 
 ## Institute of Engineering & Technology   
